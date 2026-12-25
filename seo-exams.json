@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-17",
+  "updatedAt": "2026-12-25",
   "entries": [
     {
       "id": "UIEPT",
@@ -182,6 +182,18 @@
       "source": "https://theenglishtoday.ir/آزمون-زبان-melab-چیست%D8%9F/",
       "kind": "guide",
       "title": "راهنمای ساختار آزمون MELAB"
+    },
+    {
+      "id": "TELP",
+      "label": "TELP دانشگاه فردوسی مشهد",
+      "aliases": [
+        "telp",
+        "آزمون زبان دانشگاه فردوسی مشهد",
+        "بسندگی زبان دانشگاه فردوسی"
+      ],
+      "source": "https://theenglishtoday.ir/آزمون-telp/",
+      "kind": "guide",
+      "title": "راهنمای آزمون TELP دانشگاه فردوسی مشهد"
     }
   ]
 }
