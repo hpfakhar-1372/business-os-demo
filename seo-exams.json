@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-25",
+  "updatedAt": "2026-12-30",
   "entries": [
     {
       "id": "UIEPT",
@@ -194,6 +194,17 @@
       "source": "https://theenglishtoday.ir/آزمون-telp/",
       "kind": "guide",
       "title": "راهنمای آزمون TELP دانشگاه فردوسی مشهد"
+    },
+    {
+      "id": "TUMS-PLACEMENT",
+      "label": "آزمون تعیین سطح زبان دانشگاه علوم پزشکی تهران",
+      "aliases": [
+        "آزمون تعیین سطح زبان دانشگاه علوم پزشکی تهران",
+        "تعیین سطح زبان علوم پزشکی تهران"
+      ],
+      "source": "https://theenglishtoday.ir/%D8%B3%D9%88%D8%A7%D9%84%D8%A7%D8%AA-%D8%AA%D8%B9%DB%8C%DB%8C%D9%86-%D8%B3%D8%B7%D8%AD-%D8%B2%D8%A8%D8%A7%D9%86-%D8%B9%D9%84%D9%88%D9%85-%D9%BE%D8%B2%D8%B4%DA%A9%DB%8C/",
+      "kind": "guide",
+      "title": "نمونه سؤالات آزمون تعیین سطح زبان دانشگاه علوم پزشکی تهران"
     }
   ]
 }
